@@ -20,3 +20,7 @@ Next, I wanted to play around with the buzzer to see what I could do with the bu
 
 From these two diagrams, I made the final project design. I made the 4 LEDs, 4 buttons, and a buzzer. From this, I connected the LED'S in 2,4,6, and 8 for the digital pins. I made the buttons 3,5,7, and 9 on the Arduino in the digital pins. Finally, I connected the buzzer to the 10 pin on the Arduino. Below is what my final project looked like.
 ![final](https://user-images.githubusercontent.com/39034944/39790563-d4122be8-5304-11e8-9509-d4a8e6e7dab8.PNG)
+
+**Parts Lists**
+
+These are the parts that I need, according to Fritzing
