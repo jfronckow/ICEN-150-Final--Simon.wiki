@@ -24,3 +24,5 @@ From these two diagrams, I made the final project design. I made the 4 LEDs, 4 b
 **Parts Lists**
 
 These are the parts that I need, according to Fritzing
+![partlist1](https://user-images.githubusercontent.com/39034944/39791866-ceb9c64a-530b-11e8-8cb5-566dd255dc9f.PNG)
+![partslist2](https://user-images.githubusercontent.com/39034944/39791867-d17bebc4-530b-11e8-9467-13e63247e8a9.PNG)
