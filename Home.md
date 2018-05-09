@@ -1,4 +1,8 @@
 Welcome to the ICEN-150-Final--Simon wiki!
+
+**Introduction**
+
+
 Here is my diagram of my circuit.
 
 I started with a button and a LED. The button lights up the LED when pressed. the circuit for a button isn't very complicated. It uses a button, a line to ground connected to a resistor (I used 10,000 Ohms) a 5 volt line, and a wire that goes to a digital pin. It also needs a wire going from 5 volts and ground to the breadboard, as shown below. I used Tinkercad for the diagramming.
