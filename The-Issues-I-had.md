@@ -2,4 +2,4 @@ I only had three issues during the project. First was regarding the random numbe
 
 I also ran into the issue about making the button that corresponded to the LED make the required LED light up. I fixed this with a Boolean value and figured out that they could be set equal to each other. 
 
-The last issue that I had was that in Github itself. I couldn't get my code to look like code in the Wiki.
+The last issue that I had was that in Github itself. I couldn't get my code to look like code in the Wiki. I put in the Readme section where it says <code>
