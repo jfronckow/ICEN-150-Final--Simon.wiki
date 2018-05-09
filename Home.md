@@ -1,10 +1,16 @@
 Welcome to the ICEN-150-Final--Simon wiki!
 
+
 **Introduction**
+
+
 This project involved making an arduino game that was similar to the game of Simon. The game of Simon used a red, blue, green and yellow led that flashes in a random and incrementing a sequence, building off of the last sequence. The user would press the button corresponding to the light and if they got the correct sequence, then the game would increase the sequence. If the user failed to complete the sequence, then the lights would flash in a certain order, showing that a new game was started. This would be followed by a sequence of sounds. Each light also had its own unique sound. If the button was pressed for a specific light, then the light would illuminate and a sound would be played.
 
 **Hardware Configuration**
+
+
 Here is my diagram of my circuit.
+
 
 I started with a button and a LED. The button lights up the LED when pressed. the circuit for a button isn't very complicated. It uses a button, a line to ground connected to a resistor (I used 10,000 Ohms) a 5 volt line, and a wire that goes to a digital pin. It also needs a wire going from 5 volts and ground to the breadboard, as shown below. I used Tinkercad for the diagramming.
 ![button](https://user-images.githubusercontent.com/39034944/39789551-95e2b708-52fe-11e8-8ede-cc84a9701ef0.PNG)
